@@ -33,5 +33,6 @@ button:disabled { cursor: default; }
 .site p + p { margin-top: 10px; }
 .site a { color: #8fd3e2; }
 footer.site { border-top: 1px solid #ffffff1f; }
-.legal { margin-top: 24px; font-size: 13px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; }
+.legal { margin-top: 16px; font-size: 13px; }
 @media (max-width: 700px) { footer.site { padding-bottom: 90px; } }

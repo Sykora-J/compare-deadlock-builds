@@ -92,7 +92,7 @@ It is built with [Svelte](https://svelte.dev), TypeScript and [Vite](https://vit
 
 **GitHub Pages:** fork the repository, enable workflows in the Actions tab, and set Settings > Pages > Source to "GitHub Actions". Every push to `main` is then tested and published.
 
-**Your own server:** set the public address, build, and serve `dist/` as static files over HTTPS. `SITE_URL` fills in the search engine and link preview tags, `REPO_URL` the contact link. Both are optional.
+**Your own server:** set the public address, build, and serve `dist/` as static files over HTTPS. `SITE_URL` fills in the search engine and link preview tags, `REPO_URL` the repository links. Both are optional.
 
 ```sh
 # Linux, macOS

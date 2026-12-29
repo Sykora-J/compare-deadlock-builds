@@ -18,7 +18,7 @@ const CSP = [
   "form-action 'none'",
 ].join('; ')
 
-/** Adds what depends on where the site is hosted: SITE_URL enables search and share tags, REPO_URL the contact link. */
+/** Adds what depends on where the site is hosted: SITE_URL enables search and share tags, REPO_URL the repository links. */
 function hosting(): Plugin {
   const site = process.env.SITE_URL?.replace(/\/*$/, '/')
   const repo = process.env.REPO_URL
@@ -29,7 +29,9 @@ function hosting(): Plugin {
     transformIndexHtml(html, { path }) {
       const page = path.replace(/^\/(index\.html)?/, '')
       return {
-        html: html.replace('<!--contact-->', repo ? `Questions or removal requests: <a href="${repo}/issues">open an issue on GitHub</a>.` : ''),
+        html: html
+          .replace('<!--contact-->', repo ? `Questions or removal requests: <a href="${repo}/issues">open an issue on GitHub</a>.` : '')
+          .replace('<!--repo-->', repo ? `<a href="${repo}">Source code on GitHub</a> <a href="${repo}/issues">Report a problem</a>` : ''),
         tags: [
           { tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' },
           ...(site
