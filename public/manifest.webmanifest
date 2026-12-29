@@ -1,0 +1,27 @@
+{
+  "name": "Deadlock Build Compare",
+  "short_name": "Build Compare",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1b1210",
+  "theme_color": "#1b1210",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "Compare Deadlock hero builds side by side. See which items two or more builds share, what changed, and how Quick Buy, ability order and annotations differ."
+}

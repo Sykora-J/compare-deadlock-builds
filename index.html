@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Deadlock Build Compare: Compare Hero Builds Side by Side</title>
+    <meta name="description" content="Compare Deadlock hero builds side by side. See which items two or more builds share, what changed, and how Quick Buy, ability order and annotations differ." />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#1b1210" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Deadlock Build Compare" />
+    <meta property="og:title" content="Deadlock Build Compare: Compare Hero Builds Side by Side" />
+    <meta property="og:description" content="Compare Deadlock hero builds side by side. See which items two or more builds share, what changed, and how Quick Buy, ability order and annotations differ." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://api.deadlock-api.com" crossorigin />
+    <link rel="preconnect" href="https://assets-bucket.deadlock-api.com" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Deadlock Build Compare",
+        "description": "Compare Deadlock hero builds side by side. See which items two or more builds share, what changed, and how Quick Buy, ability order and annotations differ.",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <footer class="site">
+      <h2>Compare Deadlock builds side by side</h2>
+      <p>
+        Deadlock Build Compare is a free, unofficial tool that puts two or more hero builds next to each other in the
+        style of the in-game shop. Open builds by build ID, or search by name and hero.
+      </p>
+      <h3>What can I compare?</h3>
+      <ul>
+        <li><b>Items:</b> which items the builds share, which are unique, and which moved to another section.</li>
+        <li><b>Quick Buy order:</b> a line-by-line diff, so one inserted item does not hide what stayed the same.</li>
+        <li><b>Ability order:</b> when each ability is unlocked and upgraded.</li>
+        <li><b>Annotations and stats:</b> every author's notes side by side, core cost, item tiers and more.</li>
+      </ul>
+      <h3>Where do I find a build ID?</h3>
+      <p>Search for the build by name or hero in the Build Browser. The ID is shown next to every result.</p>
+      <h3>Do builds have to use the same section names?</h3>
+      <p>No. Sections are matched by their items, cost and purchase order, so it also works across languages.</p>
+      <p class="legal">
+        Unofficial fan project, not affiliated with or endorsed by Valve. Deadlock, Valve and all related names, images and
+        game content are trademarks or property of Valve Corporation. Builds are written by the Deadlock community. Data and
+        images come from <a href="https://deadlock-api.com" rel="noopener">deadlock-api.com</a>, which is independent of this
+        site. Provided as is, without warranty. <a href="./privacy.html">Privacy and licences</a>
+      </p>
+    </footer>
+    <noscript><p class="legal">This tool needs JavaScript to load and compare builds.</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
