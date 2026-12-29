@@ -6,7 +6,7 @@ Put two or more Deadlock hero builds side by side and see exactly how they diffe
 
 It is free, needs no account, and works in the browser on desktop and mobile.
 
-![Deadlock Build Compare: two builds side by side with their differences outlined](public/share.png)
+![Deadlock Build Compare: put hero builds side by side](public/share.png)
 
 ## Why
 
