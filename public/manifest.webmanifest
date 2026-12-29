@@ -21,6 +21,12 @@
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "description": "Compare Deadlock hero builds side by side. See which items two or more builds share, what changed, and how Quick Buy, ability order and annotations differ."
