@@ -123,7 +123,7 @@
 
 <main>
   <div class="top">
-    <h1><span>Deadlock</span> Build Compare</h1>
+    <h1>Compare <span>Deadlock</span> Builds</h1>
     <ul class="legend" aria-label="Legend">
       <li><b style="background:var(--removed)">−</b>only in base</li>
       <li><b style="background:var(--added)">+</b>not in base</li>
@@ -143,7 +143,7 @@
   {:then}
     {#if !builds.length && db}
       <div class="empty">
-        <h2>Compare Deadlock builds</h2>
+        <h2>Pick your builds</h2>
         <p>Open two or more builds to see which items they share, what changed, and how the buy order differs.</p>
         <button class="pill" onclick={() => (browsing = true)}>Open Build Browser</button>
       </div>

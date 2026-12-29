@@ -1,6 +1,6 @@
 {
-  "name": "Deadlock Build Compare",
-  "short_name": "Build Compare",
+  "name": "Compare Deadlock Builds",
+  "short_name": "Compare Builds",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#1b1210",

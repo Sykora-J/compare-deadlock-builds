@@ -1,12 +1,12 @@
-# Deadlock Build Compare
+# Compare Deadlock Builds
 
 Put two or more Deadlock hero builds side by side and see exactly how they differ, in the look of the in-game shop.
 
-### **[Open the app](https://sykora-j.github.io/deadlock-build-compare/)** · [See an example comparison](https://sykora-j.github.io/deadlock-build-compare/#b=204894,360732)
+### **[Open the app](https://sykora-j.github.io/compare-deadlock-builds/)** · [See an example comparison](https://sykora-j.github.io/compare-deadlock-builds/#b=204894,360732)
 
 It is free, needs no account, and works in the browser on desktop and mobile.
 
-![Deadlock Build Compare: put hero builds side by side](public/share.png)
+![Compare Deadlock Builds: put hero builds side by side](public/share.png)
 
 ## Why
 
@@ -61,19 +61,19 @@ Point at an item or ability, or tap it on mobile, to see its details and the aut
 
 ## Privacy
 
-There are no accounts, ads, analytics or cookies. The app has no server of its own: your browser loads builds and images directly from [deadlock-api.com](https://deadlock-api.com). The item list and images are kept in your browser, so return visits are fast and put little load on the API. Details are on the [privacy page](https://sykora-j.github.io/deadlock-build-compare/privacy.html).
+There are no accounts, ads, analytics or cookies. The app has no server of its own: your browser loads builds and images directly from [deadlock-api.com](https://deadlock-api.com). The item list and images are kept in your browser, so return visits are fast and put little load on the API. Details are on the [privacy page](https://sykora-j.github.io/compare-deadlock-builds/privacy.html).
 
 ## Feedback
 
-Found a bug, or two sections that should have been matched? [Open an issue](https://github.com/Sykora-J/deadlock-build-compare/issues) and include the link to your comparison.
+Found a bug, or two sections that should have been matched? [Open an issue](https://github.com/Sykora-J/compare-deadlock-builds/issues) and include the link to your comparison.
 
 ## Run it yourself
 
 You need [Node.js](https://nodejs.org) (current LTS version).
 
 ```sh
-git clone https://github.com/Sykora-J/deadlock-build-compare.git
-cd deadlock-build-compare
+git clone https://github.com/Sykora-J/compare-deadlock-builds.git
+cd compare-deadlock-builds
 npm install
 npm run dev
 ```
