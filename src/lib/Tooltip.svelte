@@ -10,6 +10,9 @@
   )
   const upgrades = $derived(item?.components.flatMap((id) => db.items.get(id) ?? []) ?? [])
 
+  let node = $state<HTMLElement>()
+  const closeOutside = (e: Event) => node?.contains(e.target as Node) || closeTip()
+
   let width = $state(0)
   let height = $state(0)
   // Beside the item on desktop, flipped to whichever side has room. Phones pin it to the bottom in CSS.
@@ -22,12 +25,12 @@
 </script>
 
 <svelte:window
-  onscrollcapture={closeTip}
-  onclickcapture={closeTip}
+  onscrollcapture={closeOutside}
+  onclickcapture={closeOutside}
   onkeydown={(e) => e.key === 'Escape' && closeTip()} />
 
-{#if item}
-  <div class="tip {item.slot}" role="tooltip" bind:offsetWidth={width} bind:offsetHeight={height} style="left:{x}px;top:{y}px">
+{#key item}{#if item}
+  <div class={["tip", item.slot, { pinned: tip.pinned }]} bind:this={node} role="tooltip" bind:offsetWidth={width} bind:offsetHeight={height} style="left:{x}px;top:{y}px">
     <header>
       <h2>{item.name}</h2>
       {#if item.cost}<span class="cost">{item.cost.toLocaleString('en-US')} souls</span>{/if}
@@ -52,10 +55,11 @@
       <p class="note"><small>{n.build}</small>{n.note}</p>
     {/each}
   </div>
-{/if}
+{/if}{/key}
 
 <style>
   .tip { position: fixed; z-index: 20; width: 320px; max-height: calc(100dvh - 16px); overflow: hidden; pointer-events: none; color: #e9e2f3; filter: drop-shadow(0 8px 20px #000b); }
+  .pinned { overflow: auto; overscroll-behavior: contain; pointer-events: auto; }
   .weapon { --a: #6b3f12; --b: #6d5337; }
   .vitality { --a: #2f4a17; --b: #4d5f38; }
   .spirit { --a: #33265f; --b: #55497a; }
@@ -75,6 +79,6 @@
   .note { margin-top: 6px; padding: 7px 12px; background: #345894; color: #e4eeff; font: 600 13px/1.35 var(--body); border-radius: var(--r); white-space: pre-line; }
   .note small { display: block; font-size: 10px; color: #a9c8ff; }
   @media (max-width: 700px) {
-    .tip { left: 8px !important; right: 8px; top: auto !important; bottom: calc(66px + env(safe-area-inset-bottom)); width: auto; max-height: 60dvh; overflow: auto; }
+    .tip { left: 8px !important; right: 8px; top: auto !important; bottom: calc(66px + env(safe-area-inset-bottom)); width: auto; max-height: 60dvh; }
   }
 </style>
